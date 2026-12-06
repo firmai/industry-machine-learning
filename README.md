@@ -281,6 +281,7 @@ See [data-science-career repo](https://github.com/firmai/data-science-career) fo
 
 * [EDGAR](https://github.com/TiesdeKok/UW_Python_Camp/blob/master/Materials/Session_5/EDGAR_walkthrough.ipynb) - A walk-through in how to obtain EDGAR data. 
 * [PyEDGAR](https://github.com/gaulinmp/pyedgar) - A library for downloading, caching, and accessing EDGAR filings.
+* [SEC EDGAR Filings MCP](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) - Zero-key MCP server for live SEC 10-K, 10-Q, 8-K, and Form 4 filing queries ([hosted docs](https://mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/)).
 * [IRS](http://social-metrics.org/sox/) - Acessing and parsing IRS filings.
 * [Financial Corporate](http://raw.rutgers.edu/Corporate%20Financial%20Data.html) - Rutgers corporate financial datasets.
 * [Non-financial Corporate](http://raw.rutgers.edu/Non-Financial%20Corporate%20Data.html) - Rutgers non-financial corporate dataset.
