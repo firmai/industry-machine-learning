@@ -918,6 +918,7 @@ See [data-science-career repo](https://github.com/firmai/data-science-career) fo
 - [House Price Portland](https://github.com/girishkuniyal/Predict-housing-prices-in-Portland) - Predict housing prices in Portland. 
 - [Zillow Prediction](https://github.com/eswar3/Zillow-prediction-models) - Zillow valuation prediction as performed on Kaggle.
 - [Real Estate](https://github.com/denadai2/real-estate-neighborhood-prediction) - Predicting real estate prices from the urban environment.
+  - [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - Free 1,000-record sample of Tokyo 23-ward used-condo transactions (2025, official MLIT open data) with Python analysis for housing-price modelling.
 
 <a name="realestate-rent"></a>
 **Rental & Leasing**
