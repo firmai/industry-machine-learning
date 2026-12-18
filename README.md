@@ -1021,4 +1021,3 @@ See [data-science-career repo](https://github.com/firmai/data-science-career) fo
 
 
 
-[Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - Free 1,000-record sample of 
